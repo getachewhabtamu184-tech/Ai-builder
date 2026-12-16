@@ -1,0 +1,6 @@
+{
+  "name": "AI Builder AI",
+  "description": "Describe any AI you need and AI Builder AI designs, builds, tests, evaluates, and exports it across 11 languages. Developed by Software Engineer Habtamu Getachew.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
